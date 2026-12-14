@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-// TLS versions, ciphers and groups are sourced from https://ssl-config.mozilla.org/guidelines/5.7.json
+// TLS versions, ciphers and groups are sourced from https://ssl-config.mozilla.org/guidelines/5.8.json
 package v1
 
 import (
@@ -144,9 +144,9 @@ func groupToGoID(version TLSProtocolVersion, group TLSGroupName) (tls.CurveID, b
 		case "X25519MLKEM768":
 			return tls.X25519MLKEM768, true
 		case "SecP256r1MLKEM768":
-			return tls.CurveID(4587), true // tls.SecP256r1MLKEM768; constant requires Go 1.26
+			return tls.SecP256r1MLKEM768, true
 		case "SecP384r1MLKEM1024":
-			return tls.CurveID(4589), true // tls.SecP384r1MLKEM1024; constant requires Go 1.26
+			return tls.SecP384r1MLKEM1024, true
 		}
 	}
 
@@ -167,9 +167,9 @@ func goCurveToOpenSSL(id tls.CurveID) (string, bool) {
 	// hybrids
 	case tls.X25519MLKEM768:
 		return "X25519MLKEM768", true
-	case tls.CurveID(4587): // SecP256r1MLKEM768
+	case tls.SecP256r1MLKEM768:
 		return "SecP256r1MLKEM768", true
-	case tls.CurveID(4589): // SecP384r1MLKEM1024
+	case tls.SecP384r1MLKEM1024:
 		return "SecP384r1MLKEM1024", true
 	default:
 		return "", false

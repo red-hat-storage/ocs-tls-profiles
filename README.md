@@ -2,7 +2,7 @@
 
 Provides the `TLSProfile` Kubernetes API for configuring TLS settings (protocol version, ciphers, key exchange groups) for components in a centralized, structured way.
 
-The `api/` module is the primary artifact; see [api/README.md](api/README.md) for the API reference and usage. The rest of the repository is kubebuilder scaffolding for generating and distributing the CRD.
+The `api/` module is the primary artifact; see [api/README.md](api/README.md) for the API reference and usage. The rest of the repository is kubebuilder scaffolding for generating and distributing the CRD and no controllers are packaged.
 
 ## Install the CRD
 

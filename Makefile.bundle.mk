@@ -3,7 +3,7 @@ IMAGE_REGISTRY ?= quay.io
 REGISTRY_NAMESPACE ?= ocs-dev
 IMAGE_TAG ?= latest
 IMAGE_NAME ?= ocs-tls-profiles
-VERSION ?= 4.22.0
+VERSION ?= 5.2.0
 
 include Makefile
 
