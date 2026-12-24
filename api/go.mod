@@ -1,6 +1,6 @@
 module github.com/red-hat-storage/ocs-tls-profiles/api
 
-go 1.25.0
+go 1.25.13
 
 require k8s.io/apimachinery v0.35.3
 
