@@ -1,6 +1,6 @@
 module github.com/red-hat-storage/ocs-tls-profiles
 
-go 1.25.0
+go 1.25.13
 
 replace github.com/red-hat-storage/ocs-tls-profiles/api => ./api
 
